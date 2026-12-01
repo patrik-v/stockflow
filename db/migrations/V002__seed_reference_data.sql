@@ -1,0 +1,24 @@
+INSERT INTO warehouses (code, name, city) VALUES ('BUD', 'Budapest központi raktár', 'Budapest');
+INSERT INTO warehouses (code, name, city) VALUES ('GYR', 'Győri raktár', 'Győr');
+
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('KB-001', 'Mechanikus billentyűzet', 24990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('MS-002', 'Vezeték nélküli egér', 8990, 20);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('MN-003', 'Full HD monitor', 58990, 5);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('HS-004', 'USB fejhallgató mikrofonnal', 12990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('WC-005', 'Full HD webkamera', 15990, 8);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('DS-006', 'USB-C dokkolóállomás', 32990, 5);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('CB-007', 'USB-C kábel 2 méter', 2990, 30);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('CH-008', '65 W USB-C töltő', 9990, 15);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('ST-009', 'USB 3.0 pendrive 64 GB', 3990, 25);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('EX-010', 'Külső SSD 1 TB', 34990, 8);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('RT-011', 'Kétsávos Wi-Fi router', 18990, 6);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('SW-012', '8 portos gigabites switch', 10990, 8);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('SP-013', 'Bluetooth hangszóró', 14990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('MT-014', 'Monitorállvány', 7990, 12);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('MP-015', 'Ergonomikus egérpad', 3490, 20);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('LP-016', 'Laptopállvány', 8990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('PW-017', 'Hordozható akkumulátor 20000 mAh', 11990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('AD-018', 'USB-C – HDMI adapter', 5990, 15);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('KB-019', 'Vezeték nélküli billentyűzet', 10990, 10);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('MS-020', 'Vezeték nélküli ergonomikus egér', 7990, 12);
+INSERT INTO products (sku, name, unit_price, min_stock) VALUES ('UPS-021', 'Szünetmentes tápegység 850 VA', 27990, 4);
