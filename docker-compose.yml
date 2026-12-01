@@ -1,0 +1,35 @@
+services:
+  db:
+    image: gvenzl/oracle-free:slim-faststart
+    container_name: stockflow-db
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD}
+      APP_USER: stockflow
+      APP_USER_PASSWORD: ${APP_USER_PASSWORD}
+    ports:
+      - "1521:1521"
+    volumes:
+      - oracle-data:/opt/oracle/oradata
+    healthcheck:
+      test: ["CMD", "healthcheck.sh"]
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  migrate:
+    image: flyway/flyway:latest
+    environment:
+      FLYWAY_URL: jdbc:oracle:thin:@//db:1521/FREEPDB1
+      FLYWAY_USER: stockflow
+      FLYWAY_PASSWORD: ${APP_USER_PASSWORD}
+      FLYWAY_LOCATIONS: filesystem:/flyway/sql
+    command: migrate
+    volumes:
+      - ./db/migrations:/flyway/sql
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  oracle-data:
